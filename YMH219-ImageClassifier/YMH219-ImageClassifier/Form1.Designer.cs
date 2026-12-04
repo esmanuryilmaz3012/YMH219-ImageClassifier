@@ -28,12 +28,84 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            pbGorsel = new PictureBox();
+            btnGorselSec = new Button();
+            btnTahminEt = new Button();
+            lblSonuc = new Label();
+            lblGuven = new Label();
+            ((System.ComponentModel.ISupportInitialize)pbGorsel).BeginInit();
+            SuspendLayout();
+            // 
+            // pbGorsel
+            // 
+            pbGorsel.Location = new Point(392, 310);
+            pbGorsel.Name = "pbGorsel";
+            pbGorsel.Size = new Size(100, 50);
+            pbGorsel.SizeMode = PictureBoxSizeMode.Zoom;
+            pbGorsel.TabIndex = 0;
+            pbGorsel.TabStop = false;
+            // 
+            // btnGorselSec
+            // 
+            btnGorselSec.Location = new Point(374, 78);
+            btnGorselSec.Name = "btnGorselSec";
+            btnGorselSec.Size = new Size(89, 23);
+            btnGorselSec.TabIndex = 1;
+            btnGorselSec.Text = "Görüntü Seç";
+            btnGorselSec.UseVisualStyleBackColor = true;
+            btnGorselSec.Click += btnGorselSec_Click;
+            // 
+            // btnTahminEt
+            // 
+            btnTahminEt.Location = new Point(478, 121);
+            btnTahminEt.Name = "btnTahminEt";
+            btnTahminEt.Size = new Size(75, 23);
+            btnTahminEt.TabIndex = 2;
+            btnTahminEt.Text = "Tahmin Et";
+            btnTahminEt.UseVisualStyleBackColor = true;
+            btnTahminEt.Click += btnTahminEt_Click;
+            // 
+            // lblSonuc
+            // 
+            lblSonuc.AutoSize = true;
+            lblSonuc.Location = new Point(296, 181);
+            lblSonuc.Name = "lblSonuc";
+            lblSonuc.Size = new Size(38, 15);
+            lblSonuc.TabIndex = 3;
+            lblSonuc.Text = "label1";
+            // 
+            // lblGuven
+            // 
+            lblGuven.AutoSize = true;
+            lblGuven.Location = new Point(367, 213);
+            lblGuven.Name = "lblGuven";
+            lblGuven.Size = new Size(38, 15);
+            lblGuven.TabIndex = 4;
+            lblGuven.Text = "label2";
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(lblGuven);
+            Controls.Add(lblSonuc);
+            Controls.Add(btnTahminEt);
+            Controls.Add(btnGorselSec);
+            Controls.Add(pbGorsel);
+            Name = "Form1";
             Text = "Form1";
+            ((System.ComponentModel.ISupportInitialize)pbGorsel).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private PictureBox pbGorsel;
+        private Button btnGorselSec;
+        private Button btnTahminEt;
+        private Label lblSonuc;
+        private Label lblGuven;
     }
 }
