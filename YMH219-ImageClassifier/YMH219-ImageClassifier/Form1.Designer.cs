@@ -70,18 +70,18 @@
             lblSonuc.AutoSize = true;
             lblSonuc.Location = new Point(23, 372);
             lblSonuc.Name = "lblSonuc";
-            lblSonuc.Size = new Size(38, 15);
+            lblSonuc.Size = new Size(59, 15);
             lblSonuc.TabIndex = 3;
-            lblSonuc.Text = "label1";
+            lblSonuc.Text = "Tahmin:...";
             // 
             // lblGuven
             // 
             lblGuven.AutoSize = true;
             lblGuven.Location = new Point(130, 372);
             lblGuven.Name = "lblGuven";
-            lblGuven.Size = new Size(38, 15);
+            lblGuven.Size = new Size(53, 15);
             lblGuven.TabIndex = 4;
-            lblGuven.Text = "label2";
+            lblGuven.Text = "Güven:...";
             // 
             // Form1
             // 
