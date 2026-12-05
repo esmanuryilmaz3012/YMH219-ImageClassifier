@@ -38,16 +38,16 @@
             // 
             // pbGorsel
             // 
-            pbGorsel.Location = new Point(392, 310);
+            pbGorsel.Location = new Point(12, 12);
             pbGorsel.Name = "pbGorsel";
-            pbGorsel.Size = new Size(100, 50);
+            pbGorsel.Size = new Size(768, 344);
             pbGorsel.SizeMode = PictureBoxSizeMode.Zoom;
             pbGorsel.TabIndex = 0;
             pbGorsel.TabStop = false;
             // 
             // btnGorselSec
             // 
-            btnGorselSec.Location = new Point(374, 78);
+            btnGorselSec.Location = new Point(23, 405);
             btnGorselSec.Name = "btnGorselSec";
             btnGorselSec.Size = new Size(89, 23);
             btnGorselSec.TabIndex = 1;
@@ -57,7 +57,7 @@
             // 
             // btnTahminEt
             // 
-            btnTahminEt.Location = new Point(478, 121);
+            btnTahminEt.Location = new Point(130, 405);
             btnTahminEt.Name = "btnTahminEt";
             btnTahminEt.Size = new Size(75, 23);
             btnTahminEt.TabIndex = 2;
@@ -68,7 +68,7 @@
             // lblSonuc
             // 
             lblSonuc.AutoSize = true;
-            lblSonuc.Location = new Point(296, 181);
+            lblSonuc.Location = new Point(23, 372);
             lblSonuc.Name = "lblSonuc";
             lblSonuc.Size = new Size(38, 15);
             lblSonuc.TabIndex = 3;
@@ -77,7 +77,7 @@
             // lblGuven
             // 
             lblGuven.AutoSize = true;
-            lblGuven.Location = new Point(367, 213);
+            lblGuven.Location = new Point(130, 372);
             lblGuven.Name = "lblGuven";
             lblGuven.Size = new Size(38, 15);
             lblGuven.TabIndex = 4;
