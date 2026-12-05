@@ -1,7 +1,9 @@
 using System;
 using System.Drawing;
 using System.IO;
+using System.Linq;
 using System.Windows.Forms;
+using static YMH219_ImageClassifier.ImageClassifierModel;
 
 namespace YMH219_ImageClassifier // Kendi dosyandaki namespace'i koru
 {
@@ -31,7 +33,6 @@ namespace YMH219_ImageClassifier // Kendi dosyandaki namespace'i koru
 
         private void btnTahminEt_Click(object sender, EventArgs e)
         {
-            // Önce bir görüntü seçilmiş mi kontrol et
             if (string.IsNullOrEmpty(secilenGorselYolu))
             {
                 MessageBox.Show("Lütfen önce bir görüntü seçin.", "Uyarı",
@@ -39,9 +40,26 @@ namespace YMH219_ImageClassifier // Kendi dosyandaki namespace'i koru
                 return;
             }
 
-            // Model adımına kadar geçici sonuç
-            lblSonuc.Text = "Tahmin: (model henüz eklenmedi)";
-            lblGuven.Text = "Güven: -";
+            try
+            {
+                // 1. Dosyayı baytlara çevir
+                byte[] goruntuVerisi = File.ReadAllBytes(secilenGorselYolu);
+
+                // 2. Modele verilecek girdiyi hazırla
+                var girdi = new ModelInput { ImageSource = goruntuVerisi };
+
+                // 3. Tahmin yap ve en yüksek skorlu sonucu al
+                var enIyi = ImageClassifierModel.PredictAllLabels(girdi).First();
+
+                // 4. Sonucu arayüzde göster
+                lblSonuc.Text = "Tahmin: " + enIyi.Key;
+                lblGuven.Text = "Güven: %" + (enIyi.Value * 100).ToString("F1");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Tahmin yapılamadı: " + ex.Message, "Hata",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void GorseliGoster(string dosyaYolu)
