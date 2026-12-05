@@ -94,7 +94,7 @@
             Controls.Add(btnGorselSec);
             Controls.Add(pbGorsel);
             Name = "Form1";
-            Text = "Form1";
+            Text = "Image Classifier";
             ((System.ComponentModel.ISupportInitialize)pbGorsel).EndInit();
             ResumeLayout(false);
             PerformLayout();
